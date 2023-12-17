@@ -26,7 +26,7 @@ Give it a title, enter a description of what to add / change, like so...
 
 The dialog uses markdown formatting, you can use the buttons if you're not familiar (and [here is a cheat sheet](https://www.markdownguide.org/cheat-sheet/) which shows the basics). You can click on the `Preview` tab to see what the markdown'd text will format to.
 
-Click on the gear icon next to add a nice little tag, for organizational purposes. It will probably be a `documenatation` (if you want to add a link or a guide) or a `question` tag. You can add multiple tags if necessary. 
+Click on the gear icon next to `Labels` add a nice little tag, for organizational purposes. It will probably be a `documenatation` (if you want to add a link or a guide) or a `question` tag. You can add multiple tags if necessary. 
 
 When you're done, click the green submit button, and congratulations! You just made a contribution.  
 
